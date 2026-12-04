@@ -8,7 +8,7 @@ export default class Apptrace {
     private static _registerWakeUpCallback: AppInfoCallback | null = null;
 
     private static _addNativeEventListener() {
-        if (sys.os === sys.OS.IOS || sys.os === sys.OS.ANDROID) {
+        if (sys.isNative && (sys.os === sys.OS.IOS || sys.os === sys.OS.ANDROID)) {
             native.jsbBridgeWrapper.addNativeEventListener("installEvent", (appInfo: string) => {
                 log("installEvent appInfo: " + appInfo);
 
@@ -34,7 +34,7 @@ export default class Apptrace {
             this._hasAddNativeEventListener = true;
         }
 
-        if (sys.os === sys.OS.IOS || sys.os === sys.OS.ANDROID) {
+        if (sys.isNative && (sys.os === sys.OS.IOS || sys.os === sys.OS.ANDROID)) {
             native.jsbBridgeWrapper.dispatchEventToNative(methodName, arg);
         } else {
             log("this platform is not currently supported");

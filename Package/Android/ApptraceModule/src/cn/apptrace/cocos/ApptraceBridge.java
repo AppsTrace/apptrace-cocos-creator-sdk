@@ -35,8 +35,6 @@ public class ApptraceBridge {
             public void run() {
                 Configuration configuration = new Configuration();
                 configuration.setEnableClipboard(enableClipboard);
-                // 把此处的appKey替换为管理平台分配的key
-                // configuration.setAppKey("se3wx47bse");
 
                 AppTrace.init(activity.getApplicationContext(), configuration);
                 hasInit = true;

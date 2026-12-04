@@ -1,0 +1,16 @@
+/library/
+/temp/
+/local/
+/profiles/
+/build/
+/native/engine/common/localCfg.cmake
+/node_modules/
+.DS_Store
+*.apk
+*.aab
+*.ipa
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+local.properties

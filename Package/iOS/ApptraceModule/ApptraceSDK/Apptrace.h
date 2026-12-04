@@ -82,5 +82,3 @@
 + (nullable NSString *)dumpLog;
 
 @end
-
-

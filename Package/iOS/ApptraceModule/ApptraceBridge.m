@@ -37,8 +37,7 @@ static NSString * const kParamsData = @"paramsData";
         return;
     }
     
-    // 把此处的appKey替换为管理平台分配的key
-    [Apptrace initWithDelegate:sharedInstance appKey:@"se3wx47bse"];
+    [Apptrace initWithDelegate:sharedInstance];
     
     sharedInstance.hasInit = YES;
     
