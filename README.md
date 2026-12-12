@@ -2,9 +2,9 @@
 
 Apptrace 是一个移动应用推广追踪平台，支持免填写邀请码、安装渠道归因和推广效果统计，也可通过推广链接唤醒 App 并传递业务参数。[访问 Apptrace 官网](https://www.apptrace.cn/)
 
-## 1.2.1
+## 1.2.2
 
-Android 和 iOS 原生 SDK 均为 1.2.1。Android 最低为 API 23。桥接使用 Cocos Creator 的 JsbBridgeWrapper 接口。
+Android 和 iOS 原生 SDK 均为 1.2.2。Android 最低为 API 23。桥接使用 Cocos Creator 的 JsbBridgeWrapper 接口。
 
 ## 接入 Android
 
